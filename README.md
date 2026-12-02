@@ -7,3 +7,4 @@ I can just write sth in README.md
 ## Upd 11.24
 CPU doesnt work
 ## Upd 11.25
+## Upd 12.2
