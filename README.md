@@ -9,3 +9,4 @@ CPU doesnt work
 ## Upd 11.25
 ## Upd 12.2
 ## Upd 12.3
+## Upd 12.5
