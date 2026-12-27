@@ -28,3 +28,4 @@ CPU doesnt work
 ## Upd 12.24
 ## Upd 12.25
 ## Upd 12.26
+## Upd 12.27
